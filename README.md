@@ -1,3 +1,19 @@
+<div align="center">
+
+# 🏦 Extraindo Insights do Feedback de Clientes Bancários
+
+**Bootcamp Bradesco — GenAI, Dados & Cyber** · [DIO](https://www.dio.me)
+
+![Status](https://img.shields.io/badge/status-conclu%C3%ADdo-brightgreen)
+![Bootcamp](https://img.shields.io/badge/bootcamp-Bradesco%20GenAI%2C%20Dados%20%26%20Cyber-cc092f)
+
+Prompt estruturado para análise de feedback de clientes bancários com apoio de IA generativa,
+aplicando contexto, critérios de análise e cuidados com dados sensíveis.
+
+</div>
+
+---
+
 # Desafio Criativo: Extraindo Insights do Feedback de Clientes Bancários
 
 **Bootcamp:** Bradesco - GenAI, Dados & Cyber (DIO)
